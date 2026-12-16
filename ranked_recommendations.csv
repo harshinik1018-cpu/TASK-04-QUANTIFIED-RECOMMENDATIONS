@@ -1,0 +1,4 @@
+Rank,Recommendation,Scope,Estimated_Profit_Impact,Assumptions
+1,Improve Office pricing by 2%,Office category,3448.4,2% price uplift on current net sales; volume and mix unchanged; no price elasticity included.
+2,Reduce Office unit costs by 2%,Office category,2279.099,2% reduction in cost of goods for non-returned units; sales volume and quality unchanged.
+3,Reduce South-region returns by 25%,South region,1288.9813480392158,25% of currently returned South orders are retained; each retained order earns average gross profit of non-returned South orders.

@@ -1,0 +1,4 @@
+Test_ID,Test_Case,Expected_Result,Observed_Result,Status,Evidence
+T01,Duplicate removal,Exact duplicate rows are removed,No exact duplicate rows remain after cleaning,PASS,Automated check: cleaned dataset duplicate count = 0
+T02,Missing/invalid inputs,Rows with invalid dates or missing unit_price are excluded,Cleaned rows have valid dates and non-missing unit_price,PASS,Automated check on cleaned dataset
+T03,KPI and scenario calculation,Net sales/profit and recommendation impact reconcile to formulas,Totals and scenario impacts reproduce from cleaned rows,PASS,Formula-based reconciliation; see Analysis workbook

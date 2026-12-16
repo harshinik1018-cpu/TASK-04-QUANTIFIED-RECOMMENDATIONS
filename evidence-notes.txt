@@ -1,0 +1,1 @@
+Validation checks are recorded in 05_Validation/Validation_Results.csv. For submission, capture screenshots of the Excel analysis workbook and presentation slides if evidence images are explicitly required.
